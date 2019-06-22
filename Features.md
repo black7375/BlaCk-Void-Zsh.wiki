@@ -1,0 +1,12 @@
+# System
+* zsh-help: help message
+* zsh-update: update config files, plugin, clean files
+* font-update: update nerdfont
+* history-clear: zsh history clear
+* histoty-restore: history restore
+
+# Utility
+* img: show image with terminal
+* ip-info: show IP information
+* url-short: make url short
+* weather: show weather
