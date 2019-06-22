@@ -10,3 +10,4 @@
 * ip-info: show IP information
 * url-short: make url short
 * weather: show weather
+* [fzf utils](https://github.com/junegunn/fzf/wiki/Examples)
