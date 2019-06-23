@@ -11,3 +11,7 @@
 * url-short: make url short
 * weather: show weather
 * [fzf utils](https://github.com/junegunn/fzf/wiki/Examples)
+  * `vg` with line number -> `vgl`
+  * `tm` -> `ftm`
+  * `install`(homebrew cask) -> `bcip`
+  * `unstall`(homebrew cask) -> `bccp`
