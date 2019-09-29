@@ -7,8 +7,11 @@
 * `histoty-restore`: history restore
 
 # Utility
+* `ex`: extract files
 * `img`: show image with terminal
 * `ip-info`: show IP information
+* `numfiles`: show number of files
+* `repeat`: run the command repeatedly
 * `url-short`: make url short
 * `weather`: show weather
 * [fzf utils](https://github.com/junegunn/fzf/wiki/Examples)
