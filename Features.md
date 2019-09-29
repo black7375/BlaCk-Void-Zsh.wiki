@@ -1,6 +1,7 @@
 # System
 * `zsh-help`: help message
 * `zsh-update`: update config files, plugin, clean files
+* `zsh-compile`: BVZSH compile
 * `font-update`: update nerdfont
 * `history-clear`: zsh history clear
 * `histoty-restore`: history restore
