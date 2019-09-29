@@ -1,0 +1,41 @@
+## Start Customize
+* Copy file to your home.
+  * Restrictions: Work only in `~/.ztheme`
+```
+cp $BVZSH/BlaCk-Void.ztheme ~/.ztheme
+```
+* Apply Setting  
+  Restart terminal or Start new session
+* FAQ: Can not change during use?  
+  This isn’t supported by [powerlevel10k](https://github.com/romkatv/powerlevel10k#i-am-getting-an-error-zsh-bad-math-expression-operand-expected-at-end-of-string).
+
+## Support Features
+Theme Mode, Color Mode
+
+## Theme Mode
+* `THEME MODE` list: `auto`, `powerline`, `simple`
+* **auto**
+    auto: Default is `powerline`.
+    When not support xterm or 256 color, `simple` theme Activate.
+* **Powerline**
+![powerline-nerd](https://user-images.githubusercontent.com/25581533/53680999-40fec200-3d26-11e9-8ca5-5c3723e6acdf.png)
+* **Simple**
+![simple-nerd](https://user-images.githubusercontent.com/25581533/55165124-306c2b00-51b0-11e9-9871-9ee998ed5bbd.png)
+
+## Color Mode
+* `COLOR MODE` list: `auto`, `flex`, `fixed`
+* **auto**
+    auto: Default is `fixed`.
+    When not support xterm or 256 color, `flex` color Activate.
+* **flex**
+  Use the default color of the terminal scheme.
+* **fixed**
+  Use X-Term's color to show a constant color (in most cases)
+* **Compare**
+
+| SCHEME /COLOR MODE  |  Flex |  Fixed  |
+|---|---|---|
+|  Breeze | ![bvzsh-flex-breeze](https://user-images.githubusercontent.com/25581533/65835651-e3fed500-e323-11e9-91f7-7cd89608daa7.png)  |  ![bvzsh-fixed-breeze](https://user-images.githubusercontent.com/25581533/65835646-d5b0b900-e323-11e9-887f-4efab4537048.png) |
+|  Oxygen  |  ![bvzsh-flex-oxygen](https://user-images.githubusercontent.com/25581533/65835754-03e2c880-e325-11e9-80b8-d44d46ffc5af.png) |  ![bvzsh-fixed-oxgen](https://user-images.githubusercontent.com/25581533/65835749-edd50800-e324-11e9-8a06-d47ad0f58982.png) |
+| Linux | ![bvzsh-flex-linux](https://user-images.githubusercontent.com/25581533/65835787-6045e800-e325-11e9-8506-33b6d45bdc68.png) | ![bvzsh-fixed-linux](https://user-images.githubusercontent.com/25581533/65835783-4f957200-e325-11e9-82d7-eb6abdae63e3.png) |
+| Black&Green |  ![bvzsh-flex-b g](https://user-images.githubusercontent.com/25581533/65835815-b74bbd00-e325-11e9-85a7-971122a1e8c1.png) | ![bvzsh-fixed-b g](https://user-images.githubusercontent.com/25581533/65835819-c3d01580-e325-11e9-9fc5-95e0fbf73611.png) |
