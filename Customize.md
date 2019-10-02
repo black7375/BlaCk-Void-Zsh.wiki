@@ -1,3 +1,17 @@
+## Prior knowledge
+![load_order](https://user-images.githubusercontent.com/25581533/66082147-73b2b680-e5a4-11e9-81e8-54b54864b5a2.PNG)
+* `BlaCk-Void.zshenv`: Add to path some things(`Application`, `bin`, `.local.bin` ..etc) that might be in your **home** directory(`~/`) and the location of **package manager**'s(`cargo`, `linux brew`, `snap`, ..etc) bin.
+* `BlaCk-Void.zshrc`: Main Setting File.
+* `autoload/*`: Various functions, set to lazyload([autoload](http://zsh.sourceforge.net/Doc/Release/Shell-Builtin-Commands.html)) immediately after calling BlaCk-Void.zshrc.  
+   See [Features](https://github.com/black7375/BlaCk-Void-Zsh/wiki/Features) for more information on the functions.
+* `~/.ztheme` or `BlaCk-Void.ztheme`: Customable theme setting file, load after normal plugins load.
+* `lib/*`: Loaded at the end of `BlaCk-Void.zshrc`.
+* `complition/*`: Add from `lib/completion` to `$fpath`.
+* `BlaCk-Void.zlogin`: Optimization related settings, such as byte compilation in the background.
+
+#### Can I get zsh's load order info?
+See [here](https://blog.flowblok.id.au/2013-02/shell-startup-scripts.html).
+
 ## Start Customize
 * Copy file to your home.
   * Restrictions: Work only in `~/.ztheme`
