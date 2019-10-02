@@ -6,12 +6,12 @@
 * `history-clear`: zsh history clear
 * `histoty-restore`: history restore
 
-# Utility
-* `ex`: extract files
-* `img`: show image with terminal
-* `ip-info`: show IP information
-* `numfiles`: show number of files
-* `repeat`: run the command repeatedly
+# Utility - `[Can run without args]`
+* `ex FILE_NAME`: extract files(`FILE_NAME`)
+* `img FILE_NAME`: show image(`FILE_NAME`) with terminal
+* `ip-info [IP_NUM]`: show IP(`IP_NUM`) information
+* `numfiles [DIRECTORY]`: show number of files
+* `repeat NUM COMMAND`: run the `command` repeatedly(`NUM`)
 * `url-short`: make url short
 * `weather`: show weather
 * [fzf utils](https://github.com/junegunn/fzf/wiki/Examples)
