@@ -48,7 +48,7 @@ Theme Mode, Color Mode, Icon Mode
 ![simple-nerd-single](https://user-images.githubusercontent.com/25581533/66234895-cff31300-e729-11e9-8d13-07212c736b89.png)
 * **Things that will help.**
   * Compatible with [Powerlevel9k](https://github.com/Powerlevel9k/powerlevel9k)  
-    Powerlevel9k's documents: [README](https://github.com/Powerlevel9k/powerlevel9k/blob/master/README.md), [show off your config](https://github.com/Powerlevel9k/powerlevel9k/wiki/Show-Off-Your-Config), [Stylizing Your Prompt](https://github.com/Powerlevel9k/powerlevel9k/wiki/Stylizing-Your-Prompt).  
+    Powerlevel9k's documents: [README](https://github.com/Powerlevel9k/powerlevel9k/blob/master/README.md), [show off your config](https://github.com/Powerlevel9k/powerlevel9k/wiki/Show-Off-Your-Config), [Stylizing Your Prompt](https://github.com/Powerlevel9k/powerlevel9k/wiki/Stylizing-Your-Prompt), [User Segments](https://github.com/Powerlevel9k/powerlevel9k/wiki/User-Segments).  
     [Powerlevel10k](https://github.com/romkatv/powerlevel10k)'s configs: [configs](https://github.com/romkatv/powerlevel10k/tree/master/config), [purepower](https://github.com/romkatv/dotfiles-public/blob/2d27deefd928175b80d681fc06eb2791848591fd/.purepower).
   * BlaCk-Void-Zsh's [Ztheme Doc](https://github.com/black7375/BlaCk-Void-Zsh/blob/master/BlaCk-Void.ztheme).
   * Design: [Oh-My-Zsh](https://github.com/robbyrussell/oh-my-zsh)'s [themes](https://github.com/robbyrussell/oh-my-zsh/wiki/Themes), [external themes](https://github.com/robbyrussell/oh-my-zsh/wiki/External-themes).
