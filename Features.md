@@ -36,7 +36,7 @@ You can search history by pressing the **up(↑) arrow** key.
 Please refer to [fzf](https://github.com/junegunn/fzf#key-bindings-for-command-line) for more information.
 
 
-Other examples
+**Other examples**
 ![fzf1](https://user-images.githubusercontent.com/25581533/66257960-7860b000-e7da-11e9-88d8-382c86f4866c.png)
 ![fzf2](https://user-images.githubusercontent.com/25581533/66257956-726acf00-e7da-11e9-8aa1-bd2a7311cfbc.png)
 ![fzf3](https://user-images.githubusercontent.com/25581533/66257962-7ac30a00-e7da-11e9-84dd-47c1a2d28784.png)
@@ -99,17 +99,23 @@ You can use with command `img`
 for unsupported Terminals  
 use [tiv](https://github.com/radare/tiv) or [fim](https://www.nongnu.org/fbi-improved/)
 
-for iTerm2: [imgcat](https://www.iterm2.com/documentation-images.html)
+for iTerm2  
+use [imgcat](https://www.iterm2.com/documentation-images.html)
 
-Other example
+**Other examples**
 ![img viewer fox](https://user-images.githubusercontent.com/25581533/66239368-a55a8780-e734-11e9-8500-c101c190e573.png)
+![img viewer oil](https://user-images.githubusercontent.com/25581533/66238421-8c50d700-e732-11e9-96d9-ab389ca0e637.png)
+
 
 ## Weather
 ![weather](https://user-images.githubusercontent.com/25581533/53681166-a6ec4900-3d28-11e9-80d3-a010cba7fa83.png)
+It's [wttr.in](https://wttr.in/)'s wrapper.
+
 **Useage**:  
 `weather` or `weather LOCALE LANGUAGE(option)`
 
 **Default Language**: Your system’s language
+
 
 ## Map
 ![map](https://user-images.githubusercontent.com/25581533/53681169-abb0fd00-3d28-11e9-9cf1-85bf29227ab2.png)
