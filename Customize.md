@@ -91,7 +91,7 @@ You can download patched fonts from [yanoasis/nerd-fonts](https://github.com/rya
 Installer recommend font is [Hack Nerd Font](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/Hack).
 * **powerline font**
 ![powerline-font](https://user-images.githubusercontent.com/25581533/66236185-c28b5800-e72c-11e9-9dca-bbda6bc44efe.png)
-You can download patched fonts form [powerline/fonts](https://github.com/powerline/fonts)
+You can download patched fonts from [powerline/fonts](https://github.com/powerline/fonts)
 * **Things that will help.**
   * [Nerd Font](https://www.nerdfonts.com/), [Powerline Extra Symbols](https://github.com/ryanoasis/powerline-extra-symbols), [Unicode Table](https://unicode-table.com/)
   * **Useful `command` list**
