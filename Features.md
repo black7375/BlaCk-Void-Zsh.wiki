@@ -73,6 +73,10 @@ Very simple to use git.
 * `j [keyword]`: Move to [keyword] similar directory.
 
 # Terminal Utility
+## h
+![h](https://user-images.githubusercontent.com/25581533/66260356-ae149180-e7f8-11e9-845a-67dc49852c7e.png)
+Highlight multiple letters.
+
 ## Internet Tools
 ![internettools](https://user-images.githubusercontent.com/25581533/53681148-6ee50600-3d28-11e9-909c-674b0b359ebb.png)
 * prettyping`: Show pretty ping.
