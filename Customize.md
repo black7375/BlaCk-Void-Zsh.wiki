@@ -42,9 +42,9 @@ Theme Mode, Color Mode, Icon Mode
 ![powerline-nerd](https://user-images.githubusercontent.com/25581533/53680999-40fec200-3d26-11e9-8ca5-5c3723e6acdf.png)
 * **Simple**
 ![simple-nerd](https://user-images.githubusercontent.com/25581533/55165124-306c2b00-51b0-11e9-9871-9ee998ed5bbd.png)
-* **Powerline - Single**[`dev`]
+* **Powerline - Single**
 ![powerline-nerd-single](https://user-images.githubusercontent.com/25581533/66234908-d71a2100-e729-11e9-83d8-79fd08150728.png)
-* **Simple - Single**[`dev`]
+* **Simple - Single**
 ![simple-nerd-single](https://user-images.githubusercontent.com/25581533/66234895-cff31300-e729-11e9-8d13-07212c736b89.png)
 * **Things that will help.**
   * Compatible with [Powerlevel9k](https://github.com/Powerlevel9k/powerlevel9k)  
@@ -53,7 +53,7 @@ Theme Mode, Color Mode, Icon Mode
   * BlaCk-Void-Zsh's [Ztheme Doc](https://github.com/black7375/BlaCk-Void-Zsh/blob/master/BlaCk-Void.ztheme).
   * Design: [Oh-My-Zsh](https://github.com/robbyrussell/oh-my-zsh)'s [themes](https://github.com/robbyrussell/oh-my-zsh/wiki/Themes), [external themes](https://github.com/robbyrussell/oh-my-zsh/wiki/External-themes).
 
-### Color Mode[`dev`]
+### Color Mode
 * `COLOR MODE` list: `auto`, `flex`, `fixed`
 * **auto**  
     Default is `fixed`.  
@@ -80,7 +80,7 @@ Theme Mode, Color Mode, Icon Mode
     * `POWERLEVEL9K_{ELEMENT}_FOREGROUND=COLOR`: Apply color to theme's **forground**.    
       `POWERLEVEL9K_{ELEMENT}_BACKGROUND=COLOR`: Apply color to theme's **background**.
 
-### Icon Mode[`dev`]
+### Icon Mode
 * `THEME MODE` list: `auto`, `nerd`, `powerline`
 * **auto**  
     auto: Default is `nerd`.  
