@@ -1,0 +1,31 @@
+# Installation Error
+## Icon Broken
+![icon-broken](https://user-images.githubusercontent.com/25581533/66502342-fd600800-eaff-11e9-8557-6c4fbb941d5f.png)
+### Solution
+* Terminal font set to [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts).
+* Terminal font set to [Powerline Fonts](https://github.com/powerline/fonts), Set `BVZSH_ICON` to `powerline`.
+
+## Unknown locale
+**Sample**
+```
+Traceback (most recent call last):
+File "/Users/someone/.pyenv/versions/3.7.4/bin/powerline-config", line 20, in <module>    pl = config.create_powerline_logger(args)
+File "/Users/someone/.pyenv/versions/3.7.4/lib/python3.7/site-packages/powerline/bindings/config.py", line 226, in create_powerline_logger    common_config = finish_common_config(get_preferred_output_encoding(), config['common'])
+File "/Users/someone/.pyenv/versions/3.7.4/lib/python3.7/site-packages/powerline/lib/encoding.py", line 49, in get_preferred_output_encoding    or locale.getdefaultlocale()[1]
+File "/Users/someone/.pyenv/versions/3.7.4/lib/python3.7/locale.py", line 568, in getdefaultlocale    return _parse_localename(localename)
+File "/Users/someone/.pyenv/versions/3.7.4/lib/python3.7/locale.py", line 495, in _parse_localename    raise ValueError('unknown locale: %s' % localename)ValueError: unknown locale: UTF-8
+```
+
+### Solution
+Set your [locale](https://docs.moodle.org/dev/Table_of_locales) to `~/.zshenv`.
+
+**Sample - en_US**
+```
+export LC_ALL=en_US.UTF-8
+export LANG=en_US.UTF-8
+```
+**Sample - ko_KR**
+```
+export LC_ALL=ko_KR.UTF-8
+export LANG=ko_KR.UTF-8
+```
