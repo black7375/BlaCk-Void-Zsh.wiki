@@ -5,6 +5,9 @@
 * Terminal font set to [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts).
 * Terminal font set to [Powerline Fonts](https://github.com/powerline/fonts), Set `BVZSH_ICON` to `powerline`.
 
+#### WSL(Windows Subsystem for Linux)
+https://medium.com/@slmeng/how-to-install-powerline-fonts-in-windows-b2eedecace58
+
 ## Unknown locale
 **Sample**
 ```
