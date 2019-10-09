@@ -1,20 +1,19 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
-- [-](#-)
+- [Prior knowledge](#prior-knowledge)
     - [File Load](#file-load)
         - [FAQ: Can I get zsh's load order info?](#faq-can-i-get-zshs-load-order-info)
-        - [Theme Load](#theme-load)
-    - [Let's Start Custom !!](#lets-start-custom-)
-        - [Support Features](#support-features)
-        - [Theme Mode](#theme-mode)
-        - [Color Mode](#color-mode)
-        - [Icon Mode](#icon-mode)
+    - [Theme Load](#theme-load)
+- [Let's Start Custom !!](#lets-start-custom-)
+    - [Support Features](#support-features)
+    - [Theme Mode](#theme-mode)
+    - [Color Mode](#color-mode)
+    - [Icon Mode](#icon-mode)
 
 <!-- markdown-toc end -->
-
-## Prior knowledge
-### File Load
+# Prior knowledge
+## File Load
 ![load_order](https://user-images.githubusercontent.com/25581533/66082147-73b2b680-e5a4-11e9-81e8-54b54864b5a2.PNG)
 * `BlaCk-Void.zshenv`: Add to path some things(`Application`, `bin`, `.local.bin` ..etc) that might be in your **home** directory(`~/`) and the location of **package manager**'s(`cargo`, `linux brew`, `snap`, ..etc) bin.
 * `BlaCk-Void.zshrc`: Main Setting File.
@@ -25,16 +24,16 @@ See [Features](https://github.com/black7375/BlaCk-Void-Zsh/wiki/Features) for mo
 * `complition/*`: Add from `lib/completion` to `$fpath`.
 * `BlaCk-Void.zlogin`: Optimization related settings, such as byte compilation in the background.
 
-#### FAQ: Can I get zsh's load order info?
+### FAQ: Can I get zsh's load order info?
 See [here](https://blog.flowblok.id.au/2013-02/shell-startup-scripts.html).
 
-### Theme Load
+## Theme Load
 ![ztheme-structure](https://user-images.githubusercontent.com/25581533/66234729-63781400-e729-11e9-84db-9539d32a36f3.PNG)
 Theme consists of `Color Mode`, `Icon Mode`, and `Theme Mode`.
 
 ***Color Definition*** and ***Icon Definition*** execute immediately, and ***Apply to Theme*** executes when `Theme Definition`.
 
-## Let's Start Custom !!
+# Let's Start Custom !!
 * **Copy file** to your home.
 * Restrictions: Work only in `~/.ztheme`
 ```
@@ -45,10 +44,10 @@ Restart terminal or Start new session
 * FAQ: Can not change during use?  
 This isn’t supported by [powerlevel10k](https://github.com/romkatv/powerlevel10k#i-am-getting-an-error-zsh-bad-math-expression-operand-expected-at-end-of-string).
 
-### Support Features
+## Support Features
 Theme Mode, Color Mode, Icon Mode
 
-### Theme Mode
+## Theme Mode
 * `THEME MODE` list: `auto`, `powerline`, `simple`, `powerline-single`, `simple-single`
 * **auto**  
 Default is `powerline`.  
@@ -68,7 +67,7 @@ Powerlevel9k's documents: [README](https://github.com/Powerlevel9k/powerlevel9k/
 * BlaCk-Void-Zsh's [Ztheme Doc](https://github.com/black7375/BlaCk-Void-Zsh/blob/master/BlaCk-Void.ztheme).
 * Design: [Oh-My-Zsh](https://github.com/robbyrussell/oh-my-zsh)'s [themes](https://github.com/robbyrussell/oh-my-zsh/wiki/Themes), [external themes](https://github.com/robbyrussell/oh-my-zsh/wiki/External-themes).
 
-### Color Mode
+## Color Mode
 * `COLOR MODE` list: `auto`, `flex`, `fixed`
 * **auto**  
 Default is `fixed`.  
@@ -95,7 +94,7 @@ another [Xterm Colors](https://jonasjacek.github.io/colors/).
 * `POWERLEVEL9K_{ELEMENT}_FOREGROUND=COLOR`: Apply color to theme's **forground**.    
 `POWERLEVEL9K_{ELEMENT}_BACKGROUND=COLOR`: Apply color to theme's **background**.
 
-### Icon Mode
+## Icon Mode
 * `THEME MODE` list: `auto`, `nerd`, `powerline`
 * **auto**  
 auto: Default is `nerd`.  
