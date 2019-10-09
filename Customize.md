@@ -98,7 +98,7 @@ another [Xterm Colors](https://jonasjacek.github.io/colors/).
 `POWERLEVEL9K_{ELEMENT}_BACKGROUND=COLOR`: Apply color to theme's **background**.
 
 ## Icon Mode
-* `THEME MODE` list: `auto`, `nerd`, `powerline`
+* `ICON MODE` list: `auto`, `nerd`, `powerline`
 * **auto**  
 auto: Default is `nerd`.  
 When ssh or root, `powerline` icon Activate.
