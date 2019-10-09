@@ -42,13 +42,13 @@
 * `ip-info [IP_NUM]`: show IP(`IP_NUM`) information
 * `numfiles [DIRECTORY]`: show number of files
 * `repeat NUM COMMAND`: run the `command` repeatedly(`NUM`)
-* `urlshort`: make url short
-* `weather`: show weather
+* `urlshort URL`: make `URL` short
+* `weather [LOCALE LANGUAGE(option)]`: show weather
 * [fzf utils](https://github.com/junegunn/fzf/wiki/Examples)
-* `vg` with line number -> `vgl`
-* `tm` -> `ftm`
-* `install`(homebrew cask) -> `bcip`
-* `unstall`(homebrew cask) -> `bccp`
+  * `vg` with line number -> `vgl`
+  * `tm` -> `ftm`
+  * `install`(homebrew cask) -> `bcip`
+  * `unstall`(homebrew cask) -> `bccp`
 
 
 # Easy Input
