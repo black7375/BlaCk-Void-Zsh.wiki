@@ -27,12 +27,14 @@
 
 # More Info BVZSH Functions
 ## BVZSH System
+* `zsh-clean`: Remove bytecode cleaner
 * `zsh-help`: help message
 * `zsh-update`: update config files, plugin, clean files
 * `zsh-compile`: BVZSH compile
 * `font-update`: update nerdfont
 * `history-clear`: zsh history clear
 * `histoty-restore`: history restore
+* `zsh-uninstall`: BVZSH uninstaller
 
 ## Utility - `[Can run without args]`
 * `ex FILE_NAME`: extract files(`FILE_NAME`)
