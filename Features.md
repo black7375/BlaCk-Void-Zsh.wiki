@@ -1,3 +1,54 @@
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [More Info BVZSH Functions](#more-info-bvzsh-functions)
+    - [BVZSH System](#bvzsh-system)
+    - [Utility - `[Can run without args]`](#utility---can-run-without-args)
+- [Easy Input](#easy-input)
+    - [Auto Pair](#auto-pair)
+    - [Fix](#fix)
+    - [Display info](#display-info)
+        - [Alias Tip](#alias-tip)
+        - [Tab Completion](#tab-completion)
+        - [History Substring Search](#history-substring-search)
+    - [Integration with Fzf.](#integration-with-fzf)
+    - [Git](#git)
+    - [Git X Fzf](#git-x-fzf)
+    - [Moving Directory](#moving-directory)
+- [Terminal Utility](#terminal-utility)
+    - [h](#h)
+    - [Internet Tools](#internet-tools)
+    - [URL Tools](#url-tools)
+    - [Terminal Image Viewer](#terminal-image-viewer)
+    - [Weather](#weather)
+    - [Map](#map)
+
+<!-- markdown-toc end -->
+
+# More Info BVZSH Functions
+## BVZSH System
+* `zsh-help`: help message
+* `zsh-update`: update config files, plugin, clean files
+* `zsh-compile`: BVZSH compile
+* `font-update`: update nerdfont
+* `history-clear`: zsh history clear
+* `histoty-restore`: history restore
+
+## Utility - `[Can run without args]`
+* `ex FILE_NAME`: extract files(`FILE_NAME`)
+* `img FILE_NAME`: show image(`FILE_NAME`) with terminal
+* `ip-info [IP_NUM]`: show IP(`IP_NUM`) information
+* `numfiles [DIRECTORY]`: show number of files
+* `repeat NUM COMMAND`: run the `command` repeatedly(`NUM`)
+* `urlshort`: make url short
+* `weather`: show weather
+* [fzf utils](https://github.com/junegunn/fzf/wiki/Examples)
+* `vg` with line number -> `vgl`
+* `tm` -> `ftm`
+* `install`(homebrew cask) -> `bcip`
+* `unstall`(homebrew cask) -> `bccp`
+
+
 # Easy Input
 ## Auto Pair
 ![autopair](https://user-images.githubusercontent.com/25581533/66255632-e4ceb580-e7c0-11e9-9586-3a7c542fbc2d.png)
@@ -125,26 +176,3 @@ It's [wttr.in](https://wttr.in/)'s wrapper.
 ![map](https://user-images.githubusercontent.com/25581533/53681169-abb0fd00-3d28-11e9-9cf1-85bf29227ab2.png)
 **Useage**: 
 `map`
-
-# More Info BVZSH Functions
-## BVZSH System
-* `zsh-help`: help message
-* `zsh-update`: update config files, plugin, clean files
-* `zsh-compile`: BVZSH compile
-* `font-update`: update nerdfont
-* `history-clear`: zsh history clear
-* `histoty-restore`: history restore
-
-## Utility - `[Can run without args]`
-* `ex FILE_NAME`: extract files(`FILE_NAME`)
-* `img FILE_NAME`: show image(`FILE_NAME`) with terminal
-* `ip-info [IP_NUM]`: show IP(`IP_NUM`) information
-* `numfiles [DIRECTORY]`: show number of files
-* `repeat NUM COMMAND`: run the `command` repeatedly(`NUM`)
-* `urlshort`: make url short
-* `weather`: show weather
-* [fzf utils](https://github.com/junegunn/fzf/wiki/Examples)
-  * `vg` with line number -> `vgl`
-  * `tm` -> `ftm`
-  * `install`(homebrew cask) -> `bcip`
-  * `unstall`(homebrew cask) -> `bccp`
