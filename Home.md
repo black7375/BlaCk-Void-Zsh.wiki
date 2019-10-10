@@ -5,3 +5,6 @@ Welcome to the BlaCk-Void-Zsh wiki!
 
 ## Features Information
 [Wiki:Features](https://github.com/black7375/BlaCk-Void-Zsh/wiki/Features)
+
+## Installation && Error Information
+[Wiki:Installation](https://github.com/black7375/BlaCk-Void-Zsh/wiki/Inatallation)
