@@ -8,6 +8,9 @@
 #### WSL(Windows Subsystem for Linux)
 https://medium.com/@slmeng/how-to-install-powerline-fonts-in-windows-b2eedecace58
 
+#### Install fonts in local account(Don't have `sudo` permission)
+Move fonts to `~/.local/share/fonts` && `fc-cache -f -v`
+
 ## Unknown locale
 **Sample**
 ```
