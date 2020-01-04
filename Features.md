@@ -132,7 +132,7 @@ Highlight multiple letters.
 
 ## Internet Tools
 ![internettools](https://user-images.githubusercontent.com/25581533/53681148-6ee50600-3d28-11e9-909c-674b0b359ebb.png)
-* prettyping`: Show pretty ping.
+* `prettyping`: Show pretty ping.
 * `ip-info`: Show ip info.
 
 ## URL Tools
