@@ -62,6 +62,7 @@ Write along the [Zplugin WIKI](https://zdharma.org/zplugin/wiki/INTRODUCTION/).
 * **Things that will help.**
 * [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins)
 * [BVZSH Setting](https://github.com/black7375/BlaCk-Void-Zsh/blob/8ed62665394ce74b0be3ac363f571fc4355a3ff3/BlaCk-Void.zshrc#L180)
+* [zplugin-configs](https://github.com/zdharma/zplugin-configs)
 
 ## Theme Mode
 * `THEME MODE` list: `auto`, `powerline`, `simple`, `powerline-single`, `simple-single`
