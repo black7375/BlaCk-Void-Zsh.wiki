@@ -7,6 +7,7 @@
     - [Theme Load](#theme-load)
 - [Let's Start Custom !!](#lets-start-custom-)
     - [Support Features](#support-features)
+    - [Zsh Plugins](#zsh-plugins)
     - [Theme Mode](#theme-mode)
     - [Color Mode](#color-mode)
     - [Icon Mode](#icon-mode)
@@ -34,6 +35,14 @@ Theme consists of `Color Mode`, `Icon Mode`, and `Theme Mode`.
 ***Color Definition*** and ***Icon Definition*** execute immediately, and ***Apply to Theme*** executes when `Theme Definition`.
 
 # Let's Start Custom !!
+**Plugin**
+* **Create file** to your home.
+* Restrictions: Work only in `~/.zplugins`
+```
+touch ~/.zplugins
+```
+
+**Theme**
 * **Copy file** to your home.
 * Restrictions: Work only in `~/.ztheme`
 ```
@@ -45,7 +54,14 @@ Restart terminal or Start new session
 This isn’t supported by [powerlevel10k](https://github.com/romkatv/powerlevel10k#i-am-getting-an-error-zsh-bad-math-expression-operand-expected-at-end-of-string).
 
 ## Support Features
-Theme Mode, Color Mode, Icon Mode
+* Install zsh plugins
+* Theme Mode, Color Mode, Icon Mode
+
+## Zsh Plugins
+Write along the [Zplugin WIKI](https://zdharma.org/zplugin/wiki/INTRODUCTION/).
+* **Things that will help.**
+* [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins)
+* [BVZSH Setting](https://github.com/black7375/BlaCk-Void-Zsh/blob/8ed62665394ce74b0be3ac363f571fc4355a3ff3/BlaCk-Void.zshrc#L180)
 
 ## Theme Mode
 * `THEME MODE` list: `auto`, `powerline`, `simple`, `powerline-single`, `simple-single`
