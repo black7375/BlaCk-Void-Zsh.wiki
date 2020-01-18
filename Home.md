@@ -8,3 +8,6 @@ Welcome to the BlaCk-Void-Zsh wiki!
 
 ## Installation && Error Information
 [Wiki:Installation](https://github.com/black7375/BlaCk-Void-Zsh/wiki/Inatallation)
+
+## Uninstall
+[Wiki:Uninstall](https://github.com/black7375/BlaCk-Void-Zsh/wiki/Uninstall)
