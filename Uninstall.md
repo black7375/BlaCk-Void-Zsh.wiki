@@ -1,8 +1,11 @@
 1. Go back to Bash
-`sudo chsh -s $(which bash)`
+```
+sudo chsh -s $(which bash)
+```
 
 2. Go back to Previous environment Zsh
-If the previous configuration files(`~/.zshrc` `~/.zshenv` `~/.zlogin`) exist, it will be backed up with the ".bak" file like `~/.zshrc.bak`.
+
+If the previous configuration files(`~/.zshrc` `~/.zshenv` `~/.zlogin`) exist, it will be backed up with the ".bak" file like `~/.zshrc.bak`.  
 If not, just clear configuration files.
 
 3. Uninstall
