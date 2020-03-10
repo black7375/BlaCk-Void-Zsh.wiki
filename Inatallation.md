@@ -35,3 +35,21 @@ export LANG=en_US.UTF-8
 export LC_ALL=ko_KR.UTF-8
 export LANG=ko_KR.UTF-8
 ```
+
+# Update Error
+## `zinit` Repository not found.
+Developer of the zplugin removing the repo and creating a new one with zinit.
+```
+remote: Repository not found.
+fatal: repository 'https://github.com/zdharma/zplugin.git/' not found
+remote: Repository not found.
+fatal: repository 'https://github.com/zdharma/zplugin.git/' not found
+Compiling Zinit (zcompile)...
+Reloading Zinit for the current session...
+```
+
+### solution
+```
+cd $ZPLGIN_BIN 
+git remote set-url origin https://github.com/zdharma/zinit.git  
+```
