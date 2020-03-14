@@ -50,6 +50,6 @@ Reloading Zinit for the current session...
 
 ### solution
 ```
-cd $ZPLGIN_BIN 
+cd $ZPLUGIN_DIR
 git remote set-url origin https://github.com/zdharma/zinit.git  
 ```
