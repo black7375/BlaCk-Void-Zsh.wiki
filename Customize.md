@@ -108,6 +108,7 @@ Use X-Term's color to show a constant color (in most cases)
 * Arch Wiki: [Zsh-Colors](https://wiki.archlinux.org/index.php/Zsh#Colors)
 another [Xterm Colors](https://jonasjacek.github.io/colors/).
 * **Useful `command` list**
+![color code](https://user-images.githubusercontent.com/25581533/79830100-3f61e480-8394-11ea-9ae0-cc9db202831b.png)
 * `for code ({000..255}) print -P -- "$code: %F{$code}This is how your text would look like%f"`: Show xterm **256 colors**.
 * `getColorCode foreground`: How colors are applied to the foreground.  
 `getColorCode background`: How colors are applied to the background.
