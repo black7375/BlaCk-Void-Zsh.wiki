@@ -36,6 +36,23 @@ export LC_ALL=ko_KR.UTF-8
 export LANG=ko_KR.UTF-8
 ```
 
+## WSL Performance
+[Issue #17](https://github.com/black7375/BlaCk-Void-Zsh/issues/17)
+
+### Solution
+Reference: [microsoft/WSL#4256 (comment)](https://github.com/microsoft/WSL/issues/4256#issuecomment-509051495)
+
+Create a /etc/wsl.conf with
+```
+[automount]
+enabled = false
+
+[interop]
+appendWindowsPath = false
+```
+
+You'll need to do a wsl.exe --shutdown after the change (or reboot).
+
 # Update Error
 ## `zinit` Repository not found.
 Developer of the zplugin removing the repo and creating a new one with zinit.
